@@ -2,8 +2,6 @@
 
 # Hi, I'm SivanCola
 
-[![GitHub Roast 评分徽章](https://githubroast.dev/api/badge/SivanCola)](https://githubroast.dev/u/SivanCola)
-
 AI coding, developer tooling, automation, and product-minded engineering.
 
 </div>
