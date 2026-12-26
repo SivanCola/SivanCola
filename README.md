@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://ghfind.com/u/SivanCola?ref=badge">
-    <img src="https://ghfind.com/api/card/mini/SivanCola?lang=zh" alt="SivanCola 的 ghfind 六维评分卡" width="440" />
+    <img src="https://ghfind.com/api/card/mini/SivanCola?lang=en" alt="SivanCola's ghfind scorecard across six dimensions" width="440" />
   </a>
 </p>
 
