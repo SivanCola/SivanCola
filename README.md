@@ -8,7 +8,10 @@
   </a>
 </p>
 
-I build tools for AI coding agents, from editor extensions to desktop apps.
+I’m an **AI-driven explorer** who started out as a **backend engineer**.
+
+I use AI to grow as an engineer, designer, and product builder at the same time.<br>
+On [Deepzora](https://github.com/SivanCola/deepzora), I get to decide which coding tasks to automate, prototype the desktop experience, and build the systems behind it.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
