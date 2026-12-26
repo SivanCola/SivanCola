@@ -8,27 +8,7 @@
   </a>
 </p>
 
-AI coding, developer tooling, automation, and product-minded engineering.
-
-</div>
-
-## About
-
-I build tools that make development loops faster and less fragile. Recently I have been working around AI coding workflows, coding-agent integrations, editor tooling, browser extensions, desktop utilities, and automation scripts.
-
-- Focus: AI developer experience, coding agents, productivity tooling
-- Location: HK
-- Working style: small verifiable changes, practical automation, tight feedback loops
-- Contact: [GitHub profile](https://github.com/SivanCola)
-
-## Current Interests
-
-- AI coding agents and patch-generation workflows
-- Tooling that connects CLI, desktop apps, browser extensions, and editors
-- Prompt/workflow design for reliable software engineering automation
-- TypeScript, Python, Swift, Shell, and full-stack product experiments
-
-## Toolbox
+I build tools for AI coding agents, from editor extensions to desktop apps.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -37,17 +17,4 @@ I build tools that make development loops faster and less fragile. Recently I ha
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## What I Work On
-
-- **AI-assisted development:** coding-agent workflows, patch review loops, and verification-first automation.
-- **Developer productivity:** editor extensions, browser utilities, CLI helpers, and scripts that reduce repetitive work.
-- **Product engineering:** practical interfaces, reliable workflows, and small tools that are pleasant to use every day.
-- **Automation systems:** connecting local tools, web services, and repeatable processes into dependable workflows.
-
-## GitHub Activity
-
-Public contributions and profile activity are available on [my GitHub profile](https://github.com/SivanCola).
-
-## Notes
-
-This profile is intentionally lightweight: the interesting parts should live in useful repositories, reproducible workflows, and code that survives real usage.
+</div>
