@@ -2,6 +2,12 @@
 
 # Hi, I'm SivanCola
 
+<p align="center">
+  <a href="https://ghfind.com/u/SivanCola?ref=badge">
+    <img src="https://ghfind.com/api/card/mini/SivanCola?lang=zh" alt="SivanCola 的 ghfind 六维评分卡" width="440" />
+  </a>
+</p>
+
 AI coding, developer tooling, automation, and product-minded engineering.
 
 </div>
@@ -41,12 +47,6 @@ I build tools that make development loops faster and less fragile. Recently I ha
 ## GitHub Activity
 
 Public contributions and profile activity are available on [my GitHub profile](https://github.com/SivanCola).
-
-<p align="center">
-  <a href="https://ghfind.com/u/SivanCola?ref=badge">
-    <img src="https://ghfind.com/api/card/mini/SivanCola?lang=zh" alt="SivanCola 的 ghfind 六维评分卡" width="440" />
-  </a>
-</p>
 
 ## Notes
 
